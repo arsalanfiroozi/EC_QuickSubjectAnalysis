@@ -1,0 +1,18 @@
+# Environment for the quick-analysis notebooks.
+#
+#   conda env create -f environment.yml
+#   conda activate ec-quick-analysis
+#   jupyter lab            (or pick the "ec-quick-analysis" kernel in VS Code)
+name: ec-quick-analysis
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - scipy>=1.11
+  - pandas
+  - h5py
+  - matplotlib
+  - scikit-learn
+  - jupyterlab
+  - ipykernel
